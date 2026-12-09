@@ -6,7 +6,7 @@ This public repository is the evidence and source-publication workspace for the 
 
 ## Repository status
 
-This repository has been created as a public repository. The initial documentation records the automated analyses completed to date. The two Solidity source files are now published under `contracts/`. Their GitHub Git-blob SHA-1 values were checked against locally computed Git-blob hashes for the uploaded files, and their SHA-256 fingerprints match the project-recorded values below.
+This repository has been created as a public repository. The initial documentation records the automated analyses completed to date. The two Solidity source files are now published under `contracts/`. The uploaded source files were independently SHA-256 checked, and the published GitHub file contents were fetched back and compared with the uploaded text (accounting for the Files reader's removal of the final newline). Both published files match the uploaded sources.
 
 ## Scope and limitations
 
@@ -23,7 +23,7 @@ This repository has been created as a public repository. The initial documentati
 | `SoccerLife.sol` | `ae86de729845897325bd055953e448da9729493b2c1110a82e7245249f506184` |
 | `SoccerLifePresale.sol` | `a768def573b7ed13dc93c353596eb9b176a228369dca41780ee8ecfe3ae75b33` |
 
-These fingerprints are recorded from the project's prior local verification. They must be recomputed against the files uploaded to this repository.
+These SHA-256 fingerprints were recomputed from the uploaded files and match the project-recorded values; the published GitHub contents were also checked against the uploaded text.
 
 ## Analyses recorded
 
