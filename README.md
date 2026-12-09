@@ -33,7 +33,16 @@ These SHA-256 fingerprints were recomputed from the uploaded files and match the
 - Mythril v0.24.8: analysis completed successfully with no issues reported for the analyzed presale contract under the recorded settings.
 - SmartContract.us scanner: results and interpretation are documented separately; scanner warnings include items requiring contextual interpretation.
 
-See [Automated analysis summary](reports/AUTOMATED_ANALYSIS_SUMMARY.md).
+See the supporting documents:
+- [Automated analysis summary](reports/AUTOMATED_ANALYSIS_SUMMARY.md)
+- [Security review scope](docs/SECURITY_SCOPE.md)
+- [Findings register](docs/FINDINGS_REGISTER.md)
+- [Reproducibility notes](docs/REPRODUCIBILITY.md)
+- [Audita free automated audit submission record](docs/AUDITA_SUBMISSION.md)
+
+## Audita free automated review
+
+The project is preparing to submit this public repository for Audita's free automated scan. The offer requires co-marketing (logo on Audita's site and one X post after report delivery). Audita states that the free report is automated with no human review, and that findings are not published without written permission. The report will be described only as an automated audit, not a manual audit or certification.
 
 ## Reproducibility and change control
 
