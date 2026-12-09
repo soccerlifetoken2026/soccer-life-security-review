@@ -6,7 +6,7 @@ This public repository is the evidence and source-publication workspace for the 
 
 ## Repository status
 
-This repository has been created as a public repository. The initial documentation records the automated analyses completed to date. The exact Solidity source files and reproducible build/test materials will be added only after their contents and SHA-256 hashes are checked against the project working tree.
+This repository has been created as a public repository. The initial documentation records the automated analyses completed to date. The two Solidity source files are now published under `contracts/`. Their GitHub Git-blob SHA-1 values were checked against locally computed Git-blob hashes for the uploaded files, and their SHA-256 fingerprints match the project-recorded values below.
 
 ## Scope and limitations
 
