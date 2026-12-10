@@ -27,7 +27,9 @@ These SHA-256 fingerprints were recomputed from the uploaded files and match the
 
 ## Analyses recorded
 
-- Hardhat test suite: 154 passing, 0 failing (evidence log dated 2026-12-02).
+- Hardhat test suite (historical run, 2026-12-02): 154 passing, 0 failing.
+- Fresh reproducible Hardhat run (2026-12-10): 155 passing, 0 failing; 12 Solidity files compiled with solc 0.8.28.
+- The fresh test package, reproduction logs, build configuration and SHA-256 manifest are available in [`reproducible-test-package/`](reproducible-test-package/).
 - Echidna: 50,000 calls; six properties passed (evidence package dated 2026-12-09).
 - Slither: 55 findings across 33 contracts and 102 detectors; findings are documented and triaged, not represented as all fixed.
 - Mythril v0.24.8: analysis completed successfully with no issues reported for the analyzed presale contract under the recorded settings.
