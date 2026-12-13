@@ -1,7 +1,7 @@
 # Soccer Life — Reproducible Smart Contract Test Package
 
-This package contains the Soccer Life Solidity contracts, automated
-Hardhat tests and supporting Merkle whitelist generator.
+This package directory contains the Soccer Life Solidity contracts,
+automated Hardhat tests and supporting Merkle whitelist generator.
 
 ## Scope and limitations
 
@@ -26,18 +26,18 @@ send transactions to Ethereum Mainnet or Sepolia.
 
 ## Reproduce the tests
 
-From the package root:
+From the local package root:
 
     npm ci
     npx hardhat compile
     npx hardhat test
 
-The Hardhat configuration in this package contains no public RPC
-endpoints, deployment accounts or environment-variable imports.
+The Hardhat configuration contains no public RPC endpoints,
+deployment accounts or environment-variable imports.
 
-## Fresh reproduction — 13 December 2026
+## Fresh local reproduction — 13 December 2026
 
-The package was freshly installed, compiled and tested on
+The local package was freshly installed, compiled and tested on
 13 December 2026.
 
 - Dependency installation: `npm ci` completed; npm reported 0
@@ -49,25 +49,31 @@ The package was freshly installed, compiled and tested on
   solc 0.8.28.
 - Automated tests: 155 passing, 0 failing.
 
-The corresponding logs are included in
-`evidence/test-results/`:
-- `hardhat-clean-compile-20261213.log`
-- `hardhat-clean-test-20261213.log`
+The corresponding local logs are:
+- `evidence/test-results/hardhat-clean-compile-20261213.log`
+- `evidence/test-results/hardhat-clean-test-20261213.log`
 
-The SHA-256 manifest contains 76 file entries and excludes
+The local SHA-256 manifest contains 76 file entries and excludes
 `node_modules/`. It includes generated build artifacts and the
-Hardhat cache from the verified package state. Its SHA-256 is:
+Hardhat cache. Its SHA-256 is:
 
     6c9831b985dde8311ec5e9001732e590913e0e1248d94ddb5758c1f5e0b251ae
 
-Verify the listed files from the package root with:
+Verify the local package files from the package root with:
 
     sha256sum -c MANIFEST.sha256
 
 The manifest does not hash itself.
 
-These results demonstrate reproducibility of this test suite in
-the recorded environment. They do not constitute an independent
+**Public GitHub synchronization note:** the manifest currently
+published in this repository still contains 45 entries. The two
+13 December clean-run logs and the updated 76-entry manifest have
+not yet been uploaded to the public repository. The 76-entry
+manifest hash above therefore identifies the local package only,
+not the current public GitHub copy.
+
+These results demonstrate reproducibility of the local test suite
+in the recorded environment. They do not constitute an independent
 audit or a guarantee that the contracts are free of vulnerabilities.
 
 ## Merkle whitelist generator
