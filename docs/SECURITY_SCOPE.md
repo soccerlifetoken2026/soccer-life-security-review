@@ -20,7 +20,7 @@ A reproducible Hardhat test package is present in `reproducible-test-package/`. 
 
 The local manifest contains 76 file entries and excludes `node_modules/`. It includes generated build artifacts and the Hardhat cache.
 
-**Public repository synchronization status:** the GitHub copy of `reproducible-test-package/MANIFEST.sha256` currently contains 45 entries. The two clean-run logs dated 2026-12-13 and the updated 76-entry manifest have not yet been published to GitHub. Accordingly, the 76-entry manifest describes the local package state, not the current public package state.
+**Public repository synchronization verified (2026-12-13):** the GitHub copy of `reproducible-test-package/MANIFEST.sha256` on `main` contains 76 entries. The clean compile and test logs dated 2026-12-13 are published under `reproducible-test-package/evidence/test-results/`. The manifest and both log files were fetched from GitHub and their presence verified.
 
 Recorded environment:
 - Node.js: 22.23.5.
@@ -34,7 +34,7 @@ Recorded environment:
 
 ## 3. Verification evidence
 
-- **Fresh local reproduction dated 2026-12-13:** clean dependency installation, compilation of 12 Solidity files and 155 passing Hardhat tests, 0 failing. The corresponding logs are retained in the local package; they are not yet present in the public GitHub copy.
+- **Fresh reproduction dated 2026-12-13:** clean dependency installation, compilation of 12 Solidity files and 155 passing Hardhat tests, 0 failing. The corresponding clean-install, compile and test logs are published in the public reproducible package.
 - **Echidna:** 50,000 calls; six properties passed; evidence dated 2026-12-09.
 - **Slither:** 55 findings across 33 contracts and 102 detectors: 1 High, 10 Medium, 7 Low and 37 Informational. The recorded process exit code was 255; the generated JSON was recorded as successful with no JSON error. See `docs/FINDINGS_REGISTER.md`.
 - **Mythril v0.24.8:** recorded bounded symbolic analysis of `SoccerLifePresale` completed with no issues reported under the documented settings.
