@@ -1,0 +1,4 @@
+npm notice run ethereum@1.0.0 npx
+npm notice run 'hardhat' compile
+
+Compiled 12 Solidity files with solc 0.8.28 (evm target: cancun)

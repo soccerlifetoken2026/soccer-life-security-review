@@ -92,3 +92,17 @@ remain outstanding.
 
 No deployment, presale launch or production-readiness approval
 is granted by this package.
+
+## Fresh clean reproduction — 13 December 2026
+
+A new clean compilation and test execution was performed on 13 December 2026.
+
+- Compilation: 12 Solidity files compiled successfully with solc 0.8.28.
+- Automated tests: 155 passing, 0 failing.
+- Test execution time: 44 seconds.
+
+The corresponding logs are:
+- `evidence/test-results/hardhat-clean-compile-20261213.log`
+- `evidence/test-results/hardhat-clean-test-20261213.log`
+
+This execution provides additional reproducibility evidence. It does not constitute an independent security audit or a guarantee that the contracts are free of vulnerabilities.

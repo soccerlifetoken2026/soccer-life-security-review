@@ -1,0 +1,171 @@
+{
+  "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/contracts/MerkleProofHarness.sol": {
+    "jobHash": "solc-0_8_28-dd2143ab03e27b11902068b591f55bc7b0aaaee2",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/MerkleProofHarness.sol/MerkleProofHarness.json"
+    ],
+    "buildInfoPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.json",
+    "buildInfoOutputPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.output.json",
+    "typeFilePath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/MerkleProofHarness.sol/artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/contracts/MockSLFInvalidDecimalsFeed.sol": {
+    "jobHash": "solc-0_8_28-a6be5e3f896f0f1b5e847142455b0e04dc97b080",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/MockSLFInvalidDecimalsFeed.sol/MockSLFInvalidDecimalsFeed.json"
+    ],
+    "buildInfoPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.json",
+    "buildInfoOutputPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.output.json",
+    "typeFilePath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/MockSLFInvalidDecimalsFeed.sol/artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/contracts/MockSLFPriceFeed.sol": {
+    "jobHash": "solc-0_8_28-575d95ca8e0a3bdd3f9f1b560d7958e9be43642b",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/MockSLFPriceFeed.sol/MockSLFPriceFeed.json"
+    ],
+    "buildInfoPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.json",
+    "buildInfoOutputPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.output.json",
+    "typeFilePath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/MockSLFPriceFeed.sol/artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/contracts/MockUSDC.sol": {
+    "jobHash": "solc-0_8_28-5fc6288e62a6bd5e32fd0576aac9ee15173f4097",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/MockUSDC.sol/MockUSDC.json"
+    ],
+    "buildInfoPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.json",
+    "buildInfoOutputPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.output.json",
+    "typeFilePath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/MockUSDC.sol/artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/contracts/SoccerLife.sol": {
+    "jobHash": "solc-0_8_28-fec34475303286706e6af46f2ecd2a006c414aa7",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/SoccerLife.sol/SoccerLife.json"
+    ],
+    "buildInfoPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.json",
+    "buildInfoOutputPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.output.json",
+    "typeFilePath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/SoccerLife.sol/artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/contracts/SoccerLifePresale.sol": {
+    "jobHash": "solc-0_8_28-6c2e95a531c86acca8487332142c1bb6e63cc057",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/SoccerLifePresale.sol/ISLFPriceFeed.json",
+      "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/SoccerLifePresale.sol/SoccerLifePresale.json"
+    ],
+    "buildInfoPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.json",
+    "buildInfoOutputPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.output.json",
+    "typeFilePath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/SoccerLifePresale.sol/artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/contracts/USDCApprovalTest.sol": {
+    "jobHash": "solc-0_8_28-2cd6a9128bceffdc954a8b0c72714516ac7f528a",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/USDCApprovalTest.sol/USDCApprovalTest.json"
+    ],
+    "buildInfoPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.json",
+    "buildInfoOutputPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.output.json",
+    "typeFilePath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/USDCApprovalTest.sol/artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/contracts/mocks/FeeOnTransferMockUSDC.sol": {
+    "jobHash": "solc-0_8_28-68532ea75e2b6281aff82924a98ea49d4be36e83",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/mocks/FeeOnTransferMockUSDC.sol/FeeOnTransferMockUSDC.json"
+    ],
+    "buildInfoPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.json",
+    "buildInfoOutputPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.output.json",
+    "typeFilePath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/mocks/FeeOnTransferMockUSDC.sol/artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/contracts/mocks/MockSLFTransferBehavior.sol": {
+    "jobHash": "solc-0_8_28-c5efe8593ac2b934a05ca856d0c22090f58d4f40",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/mocks/MockSLFTransferBehavior.sol/MockSLFTransferBehavior.json"
+    ],
+    "buildInfoPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.json",
+    "buildInfoOutputPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.output.json",
+    "typeFilePath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/mocks/MockSLFTransferBehavior.sol/artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/contracts/mocks/MockUSDCTransferBehavior.sol": {
+    "jobHash": "solc-0_8_28-ff4ac76cb847a27dd8796e616b139c1cb376b3dd",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/mocks/MockUSDCTransferBehavior.sol/MockUSDCTransferBehavior.json"
+    ],
+    "buildInfoPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.json",
+    "buildInfoOutputPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.output.json",
+    "typeFilePath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/mocks/MockUSDCTransferBehavior.sol/artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/contracts/mocks/ReentrantTreasury.sol": {
+    "jobHash": "solc-0_8_28-a08b5cb76fbb047aadc66572098b16e62e5bfb30",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/mocks/ReentrantTreasury.sol/ReentrantTreasury.json"
+    ],
+    "buildInfoPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.json",
+    "buildInfoOutputPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.output.json",
+    "typeFilePath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/mocks/ReentrantTreasury.sol/artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/contracts/mocks/RejectingTreasury.sol": {
+    "jobHash": "solc-0_8_28-e3c237cf6c315476b482b229071226e10ece8043",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/mocks/RejectingTreasury.sol/RejectingTreasury.json"
+    ],
+    "buildInfoPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.json",
+    "buildInfoOutputPath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.output.json",
+    "typeFilePath": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts/contracts/mocks/RejectingTreasury.sol/artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "/opt/soccerlife/audit/GITHUB_PUBLISH_20261210/reproducible-test-package/artifacts",
+    "emitsTypeDeclarations": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "RejectingTreasury",
+  "sourceName": "contracts/mocks/RejectingTreasury.sol",
+  "abi": [
+    {
+      "stateMutability": "payable",
+      "type": "receive"
+    }
+  ],
+  "bytecode": "0x6080604052348015600e575f5ffd5b50603e80601a5f395ff3fe60806040525f5ffdfea2646970667358221220040ca36338c2c401d508144903fa2fb6dafe955ca25edd3540792cd6fed7cd7464736f6c634300081c0033",
+  "deployedBytecode": "0x60806040525f5ffdfea2646970667358221220040ca36338c2c401d508144903fa2fb6dafe955ca25edd3540792cd6fed7cd7464736f6c634300081c0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {},
+  "inputSourceName": "project/contracts/mocks/RejectingTreasury.sol",
+  "buildInfoId": "solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3"
+}

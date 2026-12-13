@@ -1,0 +1,78 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "MockSLFInvalidDecimalsFeed",
+  "sourceName": "contracts/MockSLFInvalidDecimalsFeed.sol",
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "uint8",
+          "name": "decimals_",
+          "type": "uint8"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "inputs": [],
+      "name": "decimals",
+      "outputs": [
+        {
+          "internalType": "uint8",
+          "name": "",
+          "type": "uint8"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "latestRoundData",
+      "outputs": [
+        {
+          "internalType": "uint80",
+          "name": "roundId",
+          "type": "uint80"
+        },
+        {
+          "internalType": "int256",
+          "name": "answer",
+          "type": "int256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "startedAt",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "updatedAt",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint80",
+          "name": "answeredInRound",
+          "type": "uint80"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x60a0604052348015600e575f5ffd5b50604051610144380380610144833981016040819052602b916035565b60ff16608052605a565b5f602082840312156044575f5ffd5b815160ff811681146053575f5ffd5b9392505050565b60805160d561006f5f395f6038015260d55ff3fe6080604052348015600e575f5ffd5b50600436106030575f3560e01c8063313ce567146034578063feaf968c146071575b5f5ffd5b605a7f000000000000000000000000000000000000000000000000000000000000000081565b60405160ff90911681526020015b60405180910390f35b60408051600180825260208201819052429282018390526060820192909252608081019190915260a001606856fea26469706673582212206be192f218db0fcaefe26e445aa08a6fc1bda463e403d0202e5513398f8c968d64736f6c634300081c0033",
+  "deployedBytecode": "0x6080604052348015600e575f5ffd5b50600436106030575f3560e01c8063313ce567146034578063feaf968c146071575b5f5ffd5b605a7f000000000000000000000000000000000000000000000000000000000000000081565b60405160ff90911681526020015b60405180910390f35b60408051600180825260208201819052429282018390526060820192909252608081019190915260a001606856fea26469706673582212206be192f218db0fcaefe26e445aa08a6fc1bda463e403d0202e5513398f8c968d64736f6c634300081c0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {
+    "6559": [
+      {
+        "length": 32,
+        "start": 56
+      }
+    ]
+  },
+  "inputSourceName": "project/contracts/MockSLFInvalidDecimalsFeed.sol",
+  "buildInfoId": "solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3"
+}
