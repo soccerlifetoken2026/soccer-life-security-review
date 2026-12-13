@@ -1,9 +1,9 @@
 # Security Review Scope — Soccer Life (SLF)
 
-**Record date:** 2026-12-09  
+**Record date:** 2026-12-13  
 **Repository:** https://github.com/soccerlifetoken2026/soccer-life-security-review  
 **Branch:** main  
-**Review type requested:** Free automated source-code analysis (Audita)
+**Review type:** Project-maintained automated testing and security-analysis evidence; free automated third-party scan preparation.
 
 ## 1. In-scope source files
 
@@ -12,33 +12,43 @@
 | `contracts/SoccerLife.sol` | `SoccerLife` ERC-20 token | `ae86de729845897325bd055953e448da9729493b2c1110a82e7245249f506184` |
 | `contracts/SoccerLifePresale.sol` | `SoccerLifePresale` presale | `a768def573b7ed13dc93c353596eb9b176a228369dca41780ee8ecfe3ae75b33` |
 
-The source fingerprints were recomputed from the two user-uploaded files and match the project-recorded hashes. The corresponding public GitHub files were fetched back and compared with the uploaded source text.
+The source fingerprints were recomputed from the uploaded source files and the corresponding public GitHub files were fetched back and compared with the uploaded text.
 
 ## 2. Build context
 
-- Language/compiler: Solidity 0.8.28.
+The reproducible test package is published in `reproducible-test-package/`. It includes:
+- Solidity source files and test contracts/mocks;
+- `package.json` and `package-lock.json`;
+- Hardhat configuration;
+- automated test files and the Merkle whitelist generator;
+- dated compile/test logs;
+- a SHA-256 manifest.
+
+The current manifest contains 76 file entries, excludes `node_modules/`, and includes generated build artifacts and the Hardhat cache.
+
+Recorded environment:
+- Node.js: 22.23.5.
+- npm: 12.2.3.
+- Hardhat: 3.22.0.
+- Solidity compiler: 0.8.28.
+- OpenZeppelin Contracts: 5.6.1.
+- ethers: 6.17.0.
 - EVM target: Cancun.
 - Optimizer: enabled, 200 runs.
-- OpenZeppelin Contracts: 5.6.1.
-- Hardhat: 3.22.0.
-- ethers: 6.17.0.
-- Node.js: 22.23.5.
 
-The contracts import OpenZeppelin libraries. The full dependency tree, package manifest and lockfile are not currently included in this repository; therefore, this repository snapshot is not yet a complete standalone reproducible build package.
+## 3. Verification evidence
 
-## 3. Previously recorded verification
+- **Fresh reproduction dated 2026-12-13:** clean dependency installation, compilation of 12 Solidity files and 155 passing Hardhat tests, 0 failing. The corresponding logs are included in `reproducible-test-package/evidence/test-results/`.
+- **Echidna:** 50,000 calls; six properties passed; evidence dated 2026-12-09.
+- **Slither:** 55 findings across 33 contracts and 102 detectors: 1 High, 10 Medium, 7 Low and 37 Informational. The recorded process exit code was 255; the generated JSON was recorded as successful with no JSON error. See `docs/FINDINGS_REGISTER.md`.
+- **Mythril v0.24.8:** recorded bounded symbolic analysis of `SoccerLifePresale` completed with no issues reported under the documented settings.
+- **SmartContract.us and other scanner attempts:** see the automated analysis summary and findings register for the recorded output and project triage.
 
-- Hardhat test suite: 154 passing, 0 failing; evidence log recorded 2026-12-02.
-- Echidna: 50,000 calls; six properties passed; evidence package recorded 2026-12-09.
-- Slither: 55 findings recorded across 33 contracts and 102 detectors; see the findings register.
-- Mythril v0.24.8: symbolic analysis of `SoccerLifePresale` completed successfully with no issues reported under the documented settings.
-
-These results were generated against the source hashes above according to the project's local evidence records. They are not an auditor-issued opinion.
+The fresh Hardhat reproduction verifies the included local test suite; it is not an independent security assessment. The Slither, Mythril, Echidna and other scanner results are separate evidence runs with their own dates, scope and limitations.
 
 ## 4. Explicit exclusions and limitations
 
-The requested free automated scan is limited to the public repository source code and the analysis capabilities of Audita's automated harness. It does not establish:
-
+This evidence does not establish:
 - correctness of all business rules or token economics;
 - resistance to economic, oracle-manipulation, governance or market attacks;
 - safety of deployment configuration, constructor arguments, wallets, keys or operational procedures;
@@ -46,16 +56,19 @@ The requested free automated scan is limited to the public repository source cod
 - legal, regulatory, exchange-listing or marketing compliance;
 - absence of vulnerabilities.
 
-No mainnet deployment, presale launch or production authorization is implied. No private keys, seed phrases, credentials, production wallet data or environment files are part of the intended scope.
+Automated tests and scanners have bounded coverage and can miss vulnerabilities or report findings requiring contextual review. A professional independent manual audit has not been completed.
 
-## 5. Requested output
+No mainnet deployment, presale launch or production authorization is implied. No private keys, seed phrases, credentials, production wallet data or environment files are intended to be part of the published package.
 
-Please provide the automated report with:
-- severity classification;
-- affected file, contract, function and source location;
-- impact and exploitability explanation;
-- recommended remediation;
-- tool/method/source attribution for each finding;
-- explicit list of files, functions and vulnerability classes not checked.
+## 5. Requested third-party automated report
 
-Please identify the exact repository commit analyzed.
+For any third-party automated review, please:
+- identify the exact repository commit and source hashes analyzed;
+- provide severity classification;
+- identify affected file, contract, function and source location;
+- explain impact, exploitability and recommended remediation;
+- attribute each finding to the tool/method;
+- list files, functions and vulnerability classes not checked;
+- state clearly whether human review was performed.
+
+A report produced by an automated harness must be represented as automated analysis, not a manual audit, certification or guarantee.
