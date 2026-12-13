@@ -35,29 +35,40 @@ From the package root:
 The Hardhat configuration in this package contains no public RPC
 endpoints, deployment accounts or environment-variable imports.
 
-## Fresh reproduction — 10 December 2026
+## Fresh reproduction — 13 December 2026
 
-The isolated package was freshly compiled and tested on 10 December 2026.
+The package was freshly installed, compiled and tested on
+13 December 2026.
 
-- Compilation: 12 Solidity files compiled successfully with solc 0.8.28.
+- Dependency installation: `npm ci` completed; npm reported 0
+  vulnerabilities in its dependency audit.
+- Installation note: npm reported that the `esbuild` postinstall
+  script was blocked by the install-script allowlist. The compile
+  and test commands nevertheless completed successfully.
+- Compilation: 12 Solidity files compiled successfully with
+  solc 0.8.28.
 - Automated tests: 155 passing, 0 failing.
-- Test execution time: 44 seconds.
 
-The corresponding execution logs are included in
-`evidence/test-results/`.
+The corresponding logs are included in
+`evidence/test-results/`:
+- `hardhat-clean-compile-20261213.log`
+- `hardhat-clean-test-20261213.log`
 
-These results demonstrate reproducibility of this test suite in the
-recorded environment. They do not constitute an independent audit
-or a guarantee that the contracts are free of vulnerabilities.
+The SHA-256 manifest contains 76 file entries and excludes
+`node_modules/`. It includes generated build artifacts and the
+Hardhat cache from the verified package state. Its SHA-256 is:
 
-## Historical test evidence
+    6c9831b985dde8311ec5e9001732e590913e0e1248d94ddb5758c1f5e0b251ae
 
-The included log records 155 passing tests and 0 failing tests
-on 9 December 2026.
+Verify the listed files from the package root with:
 
-That historical result is evidence of the recorded execution.
-It is not a guarantee that a fresh environment will produce the
-same result. Re-run the commands above to verify independently.
+    sha256sum -c MANIFEST.sha256
+
+The manifest does not hash itself.
+
+These results demonstrate reproducibility of this test suite in
+the recorded environment. They do not constitute an independent
+audit or a guarantee that the contracts are free of vulnerabilities.
 
 ## Merkle whitelist generator
 
