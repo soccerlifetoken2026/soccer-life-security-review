@@ -18,7 +18,7 @@ These fingerprints were recomputed from the uploaded source files and the public
 
 ## 3. Hardhat test evidence
 
-A fresh reproduction was completed on 13 December 2026 using the published package under `reproducible-test-package/`.
+A fresh local reproduction was completed on 13 December 2026 using the local package under `reproducible-test-package/`.
 
 - Clean dependency installation completed with `npm ci`.
 - npm reported 0 vulnerabilities in the dependency audit for that installation.
@@ -26,7 +26,7 @@ A fresh reproduction was completed on 13 December 2026 using the published packa
 - Compilation: 12 Solidity files compiled successfully with Solidity 0.8.28.
 - Hardhat test suite: **155 passing, 0 failing**.
 
-The clean compile and test logs are included in `reproducible-test-package/evidence/test-results/`. The package includes its dependency lockfile, Hardhat configuration, tests and SHA-256 manifest. The manifest has 76 entries, excludes `node_modules/`, and includes generated build artifacts and cache.
+The clean compile and test logs are retained in the local package. They have not yet been published to the public GitHub copy. The local package manifest has 76 entries and excludes `node_modules/`; the current GitHub copy of the manifest still has 45 entries. The local manifest SHA-256 is recorded in `docs/REPRODUCIBILITY.md`.
 
 These results demonstrate successful execution of the included local test suite in the recorded environment. The npm dependency audit result is not a smart-contract security audit and does not establish contract safety.
 
@@ -85,7 +85,7 @@ The project review recorded that the token scanner warnings appear to overlook i
 
 ## 10. Reproduction instructions
 
-From `reproducible-test-package/`:
+From the local `reproducible-test-package/` directory:
 
 ```bash
 npm ci
@@ -93,7 +93,7 @@ npx hardhat compile
 npx hardhat test
 ```
 
-See `docs/REPRODUCIBILITY.md` for the fresh run details, log paths, package manifest and integrity verification.
+See `docs/REPRODUCIBILITY.md` for the fresh local run details, log paths, package manifest and integrity verification, including the current GitHub synchronization limitation.
 
 ---
 This document is a project-maintained summary of recorded automated results. It is not an auditor-issued report, certification, warranty, or investment recommendation.
