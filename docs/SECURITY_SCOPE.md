@@ -16,15 +16,11 @@ The source fingerprints were recomputed from the uploaded source files and the c
 
 ## 2. Build context
 
-The reproducible test package is published in `reproducible-test-package/`. It includes:
-- Solidity source files and test contracts/mocks;
-- `package.json` and `package-lock.json`;
-- Hardhat configuration;
-- automated test files and the Merkle whitelist generator;
-- dated compile/test logs;
-- a SHA-256 manifest.
+A reproducible Hardhat test package is present in `reproducible-test-package/`. The local package contains the Solidity sources, test contracts/mocks, package manifest and lockfile, Hardhat configuration, automated tests, Merkle whitelist generator, evidence logs and SHA-256 manifest.
 
-The current manifest contains 76 file entries, excludes `node_modules/`, and includes generated build artifacts and the Hardhat cache.
+The local manifest contains 76 file entries and excludes `node_modules/`. It includes generated build artifacts and the Hardhat cache.
+
+**Public repository synchronization status:** the GitHub copy of `reproducible-test-package/MANIFEST.sha256` currently contains 45 entries. The two clean-run logs dated 2026-12-13 and the updated 76-entry manifest have not yet been published to GitHub. Accordingly, the 76-entry manifest describes the local package state, not the current public package state.
 
 Recorded environment:
 - Node.js: 22.23.5.
@@ -38,7 +34,7 @@ Recorded environment:
 
 ## 3. Verification evidence
 
-- **Fresh reproduction dated 2026-12-13:** clean dependency installation, compilation of 12 Solidity files and 155 passing Hardhat tests, 0 failing. The corresponding logs are included in `reproducible-test-package/evidence/test-results/`.
+- **Fresh local reproduction dated 2026-12-13:** clean dependency installation, compilation of 12 Solidity files and 155 passing Hardhat tests, 0 failing. The corresponding logs are retained in the local package; they are not yet present in the public GitHub copy.
 - **Echidna:** 50,000 calls; six properties passed; evidence dated 2026-12-09.
 - **Slither:** 55 findings across 33 contracts and 102 detectors: 1 High, 10 Medium, 7 Low and 37 Informational. The recorded process exit code was 255; the generated JSON was recorded as successful with no JSON error. See `docs/FINDINGS_REGISTER.md`.
 - **Mythril v0.24.8:** recorded bounded symbolic analysis of `SoccerLifePresale` completed with no issues reported under the documented settings.
