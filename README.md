@@ -10,7 +10,11 @@ The two in-scope Solidity source files are published under `contracts/`. Their S
 
 A reproducible Hardhat test package is present under `reproducible-test-package/`. The local package was freshly installed, compiled and tested on 13 December 2026: 12 Solidity files compiled and 155 tests passed, with 0 failures. The public package manifest contains 76 entries and excludes `node_modules/`.
 
-**Publication synchronization verified (2026-12-13):** the public GitHub copy of `reproducible-test-package/MANIFEST.sha256` contains 76 entries. Both clean-run logs dated 13 December 2026 are published in `reproducible-test-package/evidence/test-results/`. The public manifest and the two logs were fetched from the `main` branch and checked for presence. The package publication is being synchronized separately.
+**Publication synchronization verified (2026-12-13):** the public GitHub copy of `reproducible-test-package/MANIFEST.sha256` contains 76 entries. Both clean-run logs dated 13 December 2026 are published in `reproducible-test-package/evidence/test-results/`. The public manifest and both logs were fetched from the `main` branch and checked for presence.
+
+**Package integrity verification:** all 76 files listed in the manifest passed SHA-256 verification. The manifest inside the reproducible archive has the same SHA-256 fingerprint as the manifest in the package directory. The archive contains no `node_modules/` files.
+
+**Separate archive artifact:** `reproducible-test-package-20261213.tar.gz` is retained separately in the repository working tree and is not included in this Git commit. Its SHA-256 is `a23e39109f4172648cae57693cc8b6ee6314bc8d6bd6fa0c0341013d1819a4ab`.
 
 ## Scope and limitations
 
@@ -31,7 +35,7 @@ These fingerprints were recomputed from the uploaded files and match the project
 
 ## Test and analysis evidence
 
-- **Fresh Hardhat reproduction (2026-12-13):** 155 passing, 0 failing; 12 Solidity files compiled successfully with solc 0.8.28. The clean-install, compile and test logs are published in the public reproducible package.
+- **Fresh Hardhat reproduction (2026-12-13):** 155 passing, 0 failing; 12 Solidity files compiled successfully with solc 0.8.28. The clean-install, compile and test logs are published in the public reproducible package. All 76 files listed in the package manifest passed SHA-256 verification.
 - **Historical Hardhat evidence:** an earlier run recorded 155 passing tests; see the dated evidence records.
 - **Echidna:** 50,000 calls; six properties passed (evidence package dated 2026-12-09).
 - **Slither:** 55 findings across 33 contracts and 102 detectors; High 1, Medium 10, Low 7, Informational 37. Findings are documented and triaged, not represented as all fixed. The recorded process exit code was 255 even though the generated JSON was recorded as successful with no JSON error.
@@ -53,7 +57,7 @@ The project is preparing to submit this public repository for Audita's free auto
 
 ## Reproducibility and change control
 
-The public test package provides the recorded commands and dependency lockfile needed to reproduce the Hardhat compile and test run. Its 76-entry SHA-256 manifest allows package-file integrity checks. The manifest and the two 13 December clean-run logs were verified in the public GitHub copy on `main`.
+The public test package provides the recorded commands and dependency lockfile needed to reproduce the Hardhat compile and test run. Its 76-entry SHA-256 manifest allows package-file integrity checks. The manifest and both 13 December clean-run logs were verified in the public GitHub copy on `main`. The separate compressed archive is retained in the repository working tree and is not included in this Git commit.
 
 Any source change after an analysis invalidates the claim that the earlier analysis covers the changed source until the relevant checks are rerun. Reviewers should verify the source fingerprints and exact repository commit before relying on recorded evidence.
 
