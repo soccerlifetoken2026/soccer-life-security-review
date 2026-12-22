@@ -8,7 +8,7 @@ This public repository is the source-publication and evidence workspace for the 
 
 The two in-scope Solidity source files are published under `contracts/`. Their SHA-256 fingerprints were recomputed from the uploaded source files and the public GitHub contents were fetched back and compared with those files.
 
-A reproducible Hardhat test package is present under `reproducible-test-package/`. The local package was freshly installed, compiled and tested on 13 December 2026: 12 Solidity files compiled and 155 tests passed, with 0 failures. The public package manifest contains 76 entries and excludes `node_modules/`.
+A reproducible Hardhat test package is present under `reproducible-test-package/`. On 22 December 2026, after fixing directory creation in the Merkle generator tests, the package was cleanly compiled and all 155 Hardhat tests passed, with 0 failures. The 12 Solidity files compiled successfully with solc 0.8.28. The public package manifest contains 76 entries and excludes `node_modules/`.
 
 **Publication synchronization verified (2026-12-13):** the public GitHub copy of `reproducible-test-package/MANIFEST.sha256` contains 76 entries. Both clean-run logs dated 13 December 2026 are published in `reproducible-test-package/evidence/test-results/`. The public manifest and both logs were fetched from the `main` branch and checked for presence.
 
@@ -53,7 +53,7 @@ See the supporting documents:
 
 ## Audita free automated review
 
-The project is preparing to submit this public repository for Audita's free automated scan. The offer requires co-marketing (logo on Audita's site and one X post after report delivery). Audita states that the free report is automated with no human review, and that findings are not published without written permission. Any resulting report will be described only as an automated report, not a manual audit or certification.
+**Status: submitted — awaiting report (2026-12-22).** The project submitted this public repository for Audita's free automated scan. The confirmation states that the request is in Audita's queue and that the report will be delivered by email. The offer requires co-marketing (logo on Audita's site and one X post after report delivery). Audita states that the free report is automated with no human review, and that findings are not published without written permission. The exact commit analyzed must be confirmed from the eventual report. Any resulting report will be described only as an automated report, not a manual audit or certification.
 
 ## Reproducibility and change control
 

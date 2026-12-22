@@ -1,8 +1,8 @@
 # Audita Free Automated Audit — Submission Record
 
-**Checked:** 2026-12-09  
-**Target repository:** https://github.com/soccerlifetoken2026/soccer-life-security-review  
-**Network/chain context:** Ethereum / EVM  
+**Submission confirmation recorded:** 2026-12-22
+**Target repository:** https://github.com/soccerlifetoken2026/soccer-life-security-review
+**Network/chain context:** Ethereum / EVM
 **Language:** Solidity 0.8.28
 
 ## Offer selected
@@ -34,15 +34,17 @@ Audita states that the free automated scan does not check business logic, econom
 
 This project is using the free automated scan as an additional independent automated review step. It is not presenting the result as a professional manual audit, certification, or authorization to deploy.
 
-## Submission workflow
+## Submission status
 
-1. Open the Audita free automated audit page.
-2. Submit the public GitHub repository URL.
-3. Confirm the request through the email sent by Audita.
-4. Wait for the report by email.
-5. Review and triage every finding against the exact commit.
-6. Do not authorize publication of findings unless separately reviewed and approved in writing.
-7. Publish the report or its link only after checking confidentiality and accuracy.
+**Status: SENT — queued by Audita.** The website confirmation states that the request was received and is in the queue. Audita will send the report to the contact email entered in the form. The repository's local and remote `main` branch were synchronized at commit `5b8bc915bdcbec19cf5b6fcaf088972de75d48bb` before submission. This is the commit available at submission time; the exact commit actually analyzed must be confirmed from Audita's report.
+
+## Next steps
+
+1. Wait for the report by email.
+2. Confirm the exact repository commit and source hashes analyzed.
+3. Review and triage every finding against that exact source.
+4. Do not authorize publication of findings unless separately reviewed and approved in writing.
+5. Publish the report or its link only after checking confidentiality and accuracy.
 
 ## Co-marketing approval
 

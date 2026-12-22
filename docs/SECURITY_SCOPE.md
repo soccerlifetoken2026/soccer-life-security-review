@@ -1,8 +1,8 @@
 # Security Review Scope — Soccer Life (SLF)
 
-**Record date:** 2026-12-13  
-**Repository:** https://github.com/soccerlifetoken2026/soccer-life-security-review  
-**Branch:** main  
+**Record date:** 2026-12-22
+**Repository:** https://github.com/soccerlifetoken2026/soccer-life-security-review
+**Branch:** main
 **Review type:** Project-maintained automated testing and security-analysis evidence; free automated third-party scan preparation.
 
 ## 1. In-scope source files
@@ -34,7 +34,7 @@ Recorded environment:
 
 ## 3. Verification evidence
 
-- **Fresh reproduction dated 2026-12-13:** clean dependency installation, compilation of 12 Solidity files and 155 passing Hardhat tests, 0 failing. The corresponding clean-install, compile and test logs are published in the public reproducible package.
+- **Fresh reproduction dated 2026-12-22:** after adding automatic creation of the Merkle generator's required directories, clean compilation of 12 Solidity files and 155 passing Hardhat tests, 0 failing. The source contracts' SHA-256 fingerprints remained unchanged. The updated test fix is included in commit `5b8bc915bdcbec19cf5b6fcaf088972de75d48bb`.
 - **Echidna:** 50,000 calls; six properties passed; evidence dated 2026-12-09.
 - **Slither:** 55 findings across 33 contracts and 102 detectors: 1 High, 10 Medium, 7 Low and 37 Informational. The recorded process exit code was 255; the generated JSON was recorded as successful with no JSON error. See `docs/FINDINGS_REGISTER.md`.
 - **Mythril v0.24.8:** recorded bounded symbolic analysis of `SoccerLifePresale` completed with no issues reported under the documented settings.
