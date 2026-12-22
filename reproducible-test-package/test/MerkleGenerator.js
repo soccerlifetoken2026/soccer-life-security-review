@@ -32,6 +32,8 @@ const WALLETS = [
 ];
 
 function writeInput(data) {
+  fs.mkdirSync(PRIVATE_DIR, { recursive: true });
+  fs.mkdirSync(OUTPUT_DIR, { recursive: true });
   fs.writeFileSync(INPUT_PATH, JSON.stringify(data, null, 2));
 }
 
