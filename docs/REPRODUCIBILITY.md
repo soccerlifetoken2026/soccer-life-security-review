@@ -6,7 +6,7 @@ A reproducible Hardhat test package is maintained under `reproducible-test-packa
 
 The public GitHub package synchronization was verified on 13 December 2026. At that time, the public manifest contained 76 entries, and the two clean-run logs dated 13 December were fetched from GitHub and verified.
 
-A further local package update was reproduced on 22 December 2026. It adds a precision-boundary test and two new clean-run logs. These additions are local and are not considered publicly synchronized until the updated package is pushed and verified.
+A further package update was reproduced on 22 December 2026. It adds a precision-boundary test and two new clean-run logs. The updated package was published and its 79-entry SHA-256 manifest and new evidence files were verified on GitHub at commit `c001758ffcec98905db5e3859514de7270a1a6ad`.
 
 ## Recorded toolchain
 
@@ -74,7 +74,7 @@ New local evidence:
 - `reproducible-test-package/evidence/test-results/hardhat-clean-test-159-20261222.log`
 - `reproducible-test-package/test/SoccerLifePresale.precision.js`
 
-These additions are local and pending publication and remote verification. The Solidity source contracts were not modified; their SHA-256 fingerprints remain unchanged.
+These additions were published and remotely verified on GitHub at commit `c001758ffcec98905db5e3859514de7270a1a6ad`. The Solidity source contracts were not modified; their SHA-256 fingerprints remain unchanged.
 
 ## Historical evidence
 
