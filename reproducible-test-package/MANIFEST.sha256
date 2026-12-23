@@ -1,5 +1,5 @@
 1b82a4b1705a5593ded243c08ee510338a61aa109b478b39be05cb6ebc9648fa  ./.gitignore
-846cdc4ceed1e4a7b8f28585e3bf4d6eda783afc6b5b7d04fe596739e35708e5  ./README.md
+3f95cdb07878f93a84efd47cbba55f2728c5caf1358dc2c81cacadc9521a82c0  ./README.md
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./artifacts/artifacts.d.ts
 22898357401bd5f587f06971f03a316026870f94c03849aa8077864bb76122fc  ./artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.json
 26e1c25438068c1bcf154316917dc6c7a80667172a9e884756dc1b119054d9a6  ./artifacts/build-info/solc-0_8_28-12d2f28948e12c72985cccc08d00e57441a2dce3.output.json
@@ -42,6 +42,8 @@ a768def573b7ed13dc93c353596eb9b176a228369dca41780ee8ecfe3ae75b33  ./contracts/So
 1165912cdc387d8bb97086f0b38857575eac0c13d778b25aaf3f1c13e8d4660a  ./contracts/mocks/ReentrantTreasury.sol
 0fcb935d154c0f611c1983c677f9dbc68f80c904e7c9a6d1086b0363a9a8e1ce  ./contracts/mocks/RejectingTreasury.sol
 442a13fd57fc19c1d8c95bdb9e61be3cd81955e59c3f93435c42b3411a0e7c4b  ./evidence/test-results/hardhat-clean-compile-20261213.log
+442a13fd57fc19c1d8c95bdb9e61be3cd81955e59c3f93435c42b3411a0e7c4b  ./evidence/test-results/hardhat-clean-compile-20261222.log
+360b9846d743f997a3e31026b01ad667ac991c598b9b5db5eada9df1e8d55e86  ./evidence/test-results/hardhat-clean-test-159-20261222.log
 ea3cb2a2eedbbc02a6b300b6a4a215b847941733649814c691624e61f5b3cefc  ./evidence/test-results/hardhat-clean-test-20261213.log
 5356e4d24f0673847ab06a7b74f160a281b642d4866b8cceec752d5155e754e2  ./evidence/test-results/hardhat-compile-20261210.log
 aa4534f3e7b3c010fcbc1c9e4a0771b77019b70bc5a72855a3e8a8ca1d2513ba  ./evidence/test-results/hardhat-reproduction-20261210.log
@@ -50,7 +52,7 @@ fa86008fc562bd3a747bd8092af79febf21e07186e851729770eb60a0f49638f  ./evidence/tes
 c487373a8ff208a1f194177e34991413fa21065e8e24ff53bd7503e180082eb2  ./package-lock.json
 3033d1e2e734a989de99bd7ca3806d9b6d65babb8ac67125e5109a1cfd32befe  ./package.json
 8656921683064d5d20a7e9580122b24da35b0f97b0a825d862954cf1b072edd7  ./scripts/merkle/generate-whitelist.js
-a142590e69f7542bdf78f5e38106bdb70211abaa629fd37ac6731e7d090beaab  ./test/MerkleGenerator.js
+3c0cb0600bcfb012ffb27213b21ee0feab5d9a5e89d89d38683670456499f8ef  ./test/MerkleGenerator.js
 86b2256e8be40dc12fbd0c513260f84dad8067092ffd102fc84fe78f50a88f3c  ./test/MerkleProofHarness.js
 8ded57e22930db60831a5ac2d4d4bb5cb6707699c4d1a5bb1f51ee3efe5e5bab  ./test/SoccerLife.deployment.js
 3432cf68beeb125f9be56a3da3eb8c14517b6529b637783ab7b898b3093bd990  ./test/SoccerLife.erc20.js
@@ -69,6 +71,7 @@ f6180398560877bf3268b7de2dbd85f07c98f2eded82ab6e1de97a7f87fcb2d6  ./test/SoccerL
 84970eb3eafbee6a1b7a6f1fa479ee8212b2885ae6928f60aae70cc0383700b0  ./test/SoccerLifePresale.js
 1686ed94dbe2b015a1b84b4aa9145575c7cc7708e00106bd56b023d0512415fe  ./test/SoccerLifePresale.minimum-purchase.js
 3a6b2e7d3f7a88c64296c5c6866e9f9af583d044dbbdf56a8e4bd40a8d3caa32  ./test/SoccerLifePresale.oracles.js
+bc3714bb8242a2b079d41b9a0632cff1639d7be6a1867de5480a362f7672345a  ./test/SoccerLifePresale.precision.js
 facdbaa6d235db6ba20f863b65970d0e4a26660005f98bc57bb3f4c4500904a3  ./test/SoccerLifePresale.purchases.js
 0bc5eb3d6b8812da369ac6fd93cecd1ef78981dca9cb7e74e33013bec05be6e0  ./test/SoccerLifePresale.quotes.js
 2def081688ce0b7c699dea058c02b7115778a7e006ea21baa21b2e46309e8c84  ./test/SoccerLifePresale.schedule.js

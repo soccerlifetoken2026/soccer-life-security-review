@@ -2,11 +2,11 @@
 
 ## Package and publication status
 
-A reproducible Hardhat test package is maintained under `reproducible-test-package/`. The local package contains the Solidity sources, tests, package manifest and lockfile, Hardhat configuration, Merkle whitelist generator, evidence logs and SHA-256 manifest.
+A reproducible Hardhat test package is maintained under `reproducible-test-package/`. It contains Solidity sources, tests, package manifest and lockfile, Hardhat configuration, the Merkle whitelist generator, evidence logs and SHA-256 manifest.
 
-The local manifest contains 76 entries, excludes `node_modules/`, and includes generated build artifacts and the Hardhat cache.
+The public GitHub package synchronization was verified on 13 December 2026. At that time, the public manifest contained 76 entries, and the two clean-run logs dated 13 December were fetched from GitHub and verified.
 
-**The public GitHub copy is not yet fully synchronized with the local package.** Its current `reproducible-test-package/MANIFEST.sha256` contains 45 entries. The two clean-run logs dated 13 December 2026 and the updated 76-entry manifest have not yet been published. The 76-entry manifest hash below therefore identifies the local package manifest only; it is not the hash of the manifest currently published on GitHub.
+A further local package update was reproduced on 22 December 2026. It adds a precision-boundary test and two new clean-run logs. These additions are local and are not considered publicly synchronized until the updated package is pushed and verified.
 
 ## Recorded toolchain
 
@@ -59,6 +59,22 @@ sha256sum -c MANIFEST.sha256
 ```
 
 The manifest excludes itself and `node_modules/`; it includes generated build artifacts and the Hardhat cache from the verified local package state.
+
+## Fresh clean reproduction — 22 December 2026
+
+A clean reproduction was run after removing the local Hardhat cache and generated artifacts:
+
+- Compilation: 12 Solidity files compiled successfully with solc 0.8.28.
+- Hardhat tests: 159 passing, 0 failing.
+- Test execution time: 45 seconds.
+- Four precision-boundary tests passed, including rejection one wei below the minimum purchase threshold, acceptance one wei above it, and USDC rounding.
+
+New local evidence:
+- `reproducible-test-package/evidence/test-results/hardhat-clean-compile-20261222.log`
+- `reproducible-test-package/evidence/test-results/hardhat-clean-test-159-20261222.log`
+- `reproducible-test-package/test/SoccerLifePresale.precision.js`
+
+These additions are local and pending publication and remote verification. The Solidity source contracts were not modified; their SHA-256 fingerprints remain unchanged.
 
 ## Historical evidence
 

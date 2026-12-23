@@ -34,7 +34,9 @@ Recorded environment:
 
 ## 3. Verification evidence
 
-- **Fresh reproduction dated 2026-12-22:** after adding automatic creation of the Merkle generator's required directories, clean compilation of 12 Solidity files and 155 passing Hardhat tests, 0 failing. The source contracts' SHA-256 fingerprints remained unchanged. The updated test fix is included in commit `5b8bc915bdcbec19cf5b6fcaf088972de75d48bb`.
+- **Fresh reproduction dated 2026-12-22:** after removing local Hardhat cache and generated artifacts, clean compilation of 12 Solidity files and 159 passing Hardhat tests, 0 failing. This run includes four precision-boundary tests in `test/SoccerLifePresale.precision.js`. The source contracts' SHA-256 fingerprints remained unchanged.
+- The 159-test run and its two logs are local evidence pending publication and remote verification. The previously published 13 December reproduction recorded 155 passing tests.
+- The Merkle generator directory-creation fix is included in commit `5b8bc915bdcbec19cf5b6fcaf088972de75d48bb`.
 - **Echidna:** 50,000 calls; six properties passed; evidence dated 2026-12-09.
 - **Slither:** 55 findings across 33 contracts and 102 detectors: 1 High, 10 Medium, 7 Low and 37 Informational. The recorded process exit code was 255; the generated JSON was recorded as successful with no JSON error. See `docs/FINDINGS_REGISTER.md`.
 - **Mythril v0.24.8:** recorded bounded symbolic analysis of `SoccerLifePresale` completed with no issues reported under the documented settings.
