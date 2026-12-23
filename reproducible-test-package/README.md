@@ -59,7 +59,7 @@ Logs:
 - evidence/test-results/hardhat-clean-compile-20261222.log
 - evidence/test-results/hardhat-clean-test-159-20261222.log
 
-The 22 December test and log additions are part of this local package update. They must not be considered published until the updated package is pushed and independently verified on GitHub.
+The 22 December test and log additions were published and independently verified on GitHub at commit `c001758ffcec98905db5e3859514de7270a1a6ad`. The SHA-256 manifest contains 79 entries.
 
 The Solidity source files were not modified by this test update. Their recorded SHA-256 fingerprints remain:
 
