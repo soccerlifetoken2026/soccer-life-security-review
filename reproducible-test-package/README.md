@@ -20,6 +20,14 @@ All Hardhat tests run on the local development network. They do not send transac
 - Optimizer: enabled, 200 runs
 - EVM target: Cancun
 
+## Recorded test evidence
+
+- 13 December 2026: 155 Hardhat tests passed, with 0 failures.
+- 22 December 2026: 159 Hardhat tests passed, with 0 failures, including four precision-boundary tests.
+- The updated 22 December evidence was published on 23 December 2026. See the dated logs under `evidence/test-results/` and verify package files using `MANIFEST.sha256`.
+
+These are reproducible test results, not an independent security audit or a guarantee that the contracts are free of vulnerabilities.
+
 ## Reproduce the tests
 
 From the package root:

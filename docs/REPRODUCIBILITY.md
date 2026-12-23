@@ -4,9 +4,9 @@
 
 A reproducible Hardhat test package is maintained under `reproducible-test-package/`. It contains Solidity sources, tests, package manifest and lockfile, Hardhat configuration, the Merkle whitelist generator, evidence logs and SHA-256 manifest.
 
-The public GitHub package synchronization was verified on 13 December 2026. At that time, the public manifest contained 76 entries, and the two clean-run logs dated 13 December were fetched from GitHub and verified.
+The first public package synchronization was verified on 13 December 2026. That historical version contained 76 manifest entries and documented 155 passing tests.
 
-A further package update was reproduced on 22 December 2026. It adds a precision-boundary test and two new clean-run logs. The updated package was published and its 79-entry SHA-256 manifest and new evidence files were verified on GitHub at commit `c001758ffcec98905db5e3859514de7270a1a6ad`.
+A further clean reproduction was completed on 22 December 2026, adding four precision-boundary tests and two new clean-run logs. The updated package, including the 159-test result, was published in commit `c001758ffcec98905db5e3859514de7270a1a6ad`. Publication and the 79-entry SHA-256 manifest, including the new evidence files, were verified on GitHub on 23 December 2026.
 
 ## Recorded toolchain
 
@@ -74,7 +74,7 @@ New local evidence:
 - `reproducible-test-package/evidence/test-results/hardhat-clean-test-159-20261222.log`
 - `reproducible-test-package/test/SoccerLifePresale.precision.js`
 
-These additions were published and remotely verified on GitHub at commit `c001758ffcec98905db5e3859514de7270a1a6ad`. The Solidity source contracts were not modified; their SHA-256 fingerprints remain unchanged.
+These additions were published in the reproducible package and remotely verified on GitHub at commit `c001758ffcec98905db5e3859514de7270a1a6ad`; they are included in the 79-entry manifest. The Solidity source contracts were not modified; their SHA-256 fingerprints remain unchanged.
 
 ## Historical evidence
 

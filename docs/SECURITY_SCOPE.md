@@ -18,9 +18,9 @@ The source fingerprints were recomputed from the uploaded source files and the c
 
 A reproducible Hardhat test package is present in `reproducible-test-package/`. The local package contains the Solidity sources, test contracts/mocks, package manifest and lockfile, Hardhat configuration, automated tests, Merkle whitelist generator, evidence logs and SHA-256 manifest.
 
-The local manifest contains 76 file entries and excludes `node_modules/`. It includes generated build artifacts and the Hardhat cache.
+The updated local manifest contains 79 file entries and excludes `node_modules/`. It includes generated build artifacts and the Hardhat cache.
 
-**Public repository synchronization verified (2026-12-13):** the GitHub copy of `reproducible-test-package/MANIFEST.sha256` on `main` contains 76 entries. The clean compile and test logs dated 2026-12-13 are published under `reproducible-test-package/evidence/test-results/`. The manifest and both log files were fetched from GitHub and their presence verified.
+**Public repository synchronization verified (2026-12-23):** the GitHub copy of `reproducible-test-package/MANIFEST.sha256` on `main` contains 79 entries. The clean compile and test logs dated 2026-12-13 and 2026-12-22 are present in the published package. The 22 December test log records 159 passing tests.
 
 Recorded environment:
 - Node.js: 22.23.5.
@@ -35,7 +35,7 @@ Recorded environment:
 ## 3. Verification evidence
 
 - **Fresh reproduction dated 2026-12-22:** after removing local Hardhat cache and generated artifacts, clean compilation of 12 Solidity files and 159 passing Hardhat tests, 0 failing. This run includes four precision-boundary tests in `test/SoccerLifePresale.precision.js`. The source contracts' SHA-256 fingerprints remained unchanged.
-- The 159-test run and its two logs are local evidence pending publication and remote verification. The previously published 13 December reproduction recorded 155 passing tests.
+- The 159-test run and its two logs were published in the reproducible package and are present in commit `c001758ffcec98905db5e3859514de7270a1a6ad`. The earlier 13 December reproduction recorded 155 passing tests.
 - The Merkle generator directory-creation fix is included in commit `5b8bc915bdcbec19cf5b6fcaf088972de75d48bb`.
 - **Echidna:** 50,000 calls; six properties passed; evidence dated 2026-12-09.
 - **Slither:** 55 findings across 33 contracts and 102 detectors: 1 High, 10 Medium, 7 Low and 37 Informational. The recorded process exit code was 255; the generated JSON was recorded as successful with no JSON error. See `docs/FINDINGS_REGISTER.md`.

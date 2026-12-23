@@ -8,11 +8,11 @@ This public repository is the source-publication and evidence workspace for the 
 
 The two in-scope Solidity source files are published under `contracts/`. Their SHA-256 fingerprints were recomputed from the uploaded source files and the public GitHub contents were fetched back and compared with those files.
 
-A reproducible Hardhat test package is present under `reproducible-test-package/`. On 22 December 2026, after fixing directory creation in the Merkle generator tests, the package was cleanly compiled and all 155 Hardhat tests passed, with 0 failures. The 12 Solidity files compiled successfully with solc 0.8.28. The public package manifest contains 76 entries and excludes `node_modules/`.
+A reproducible Hardhat test package is present under `reproducible-test-package/`. On 22 December 2026, after fixing directory creation in the Merkle generator tests, the package was cleanly compiled and all 159 Hardhat tests passed, with 0 failures. The 12 Solidity files compiled successfully with solc 0.8.28. This run includes four precision-boundary tests. The updated public package manifest contains 79 entries and excludes `node_modules/`.
 
-**Publication synchronization verified (2026-12-13):** the public GitHub copy of `reproducible-test-package/MANIFEST.sha256` contains 76 entries. Both clean-run logs dated 13 December 2026 are published in `reproducible-test-package/evidence/test-results/`. The public manifest and both logs were fetched from the `main` branch and checked for presence.
+**Publication synchronization verified (2026-12-23):** the public GitHub copy of `reproducible-test-package/MANIFEST.sha256` contains 79 entries. The clean-run logs dated 13 December and 22 December 2026, including the 159-test result, are present in the public package on `main`. The updated package and its 79-entry manifest were checked against the published commit.
 
-**Package integrity verification:** all 76 files listed in the manifest passed SHA-256 verification. The manifest inside the reproducible archive has the same SHA-256 fingerprint as the manifest in the package directory. The archive contains no `node_modules/` files.
+**Package integrity verification:** all 79 files listed in the updated package manifest passed local SHA-256 verification. The historical 13 December archive remains a separate artifact and is not represented as containing the 22 December evidence. The updated package excludes `node_modules/`.
 
 **Separate archive artifact:** `reproducible-test-package-20261213.tar.gz` is retained separately in the repository working tree and is not included in this Git commit. Its SHA-256 is `a23e39109f4172648cae57693cc8b6ee6314bc8d6bd6fa0c0341013d1819a4ab`.
 
@@ -35,7 +35,8 @@ These fingerprints were recomputed from the uploaded files and match the project
 
 ## Test and analysis evidence
 
-- **Fresh Hardhat reproduction (2026-12-13):** 155 passing, 0 failing; 12 Solidity files compiled successfully with solc 0.8.28. The clean-install, compile and test logs are published in the public reproducible package. All 76 files listed in the package manifest passed SHA-256 verification.
+- **Fresh Hardhat reproduction (2026-12-13):** 155 passing, 0 failing; 12 Solidity files compiled successfully with solc 0.8.28. The dated logs are retained as historical evidence.
+- **Fresh clean reproduction (2026-12-22):** 159 passing, 0 failing; 12 Solidity files compiled successfully with solc 0.8.28. Four precision-boundary tests were added. The updated evidence was published and verified on 2026-12-23; the package manifest contains 79 entries.
 - **Historical Hardhat evidence:** an earlier run recorded 155 passing tests; see the dated evidence records.
 - **Echidna:** 50,000 calls; six properties passed (evidence package dated 2026-12-09).
 - **Slither:** 55 findings across 33 contracts and 102 detectors; High 1, Medium 10, Low 7, Informational 37. Findings are documented and triaged, not represented as all fixed. The recorded process exit code was 255 even though the generated JSON was recorded as successful with no JSON error.
